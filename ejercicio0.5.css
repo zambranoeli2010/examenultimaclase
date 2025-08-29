@@ -1,0 +1,37 @@
+.btn-icon {
+  position: relative;
+  padding: 0.8rem 1.5rem 0.8rem 2.5rem;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #00f0ff;
+  background-color: #0a0a0a;
+  border: 2px solid #00f0ff;
+  border-radius: 8px;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px #00f0ff;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.btn-icon::before {
+  content: ""; /* Puedes cambiar por otro emoji o icono unicode */
+  position: absolute;
+  left: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.2rem;
+  color: #00f0ff;
+  transition: transform 0.3s ease;
+}
+
+.btn-icon:hover {
+  background-color: #00f0ff;
+  color: #0a0a0a;
+  box-shadow: 0 0 15px #00f0ff;
+}
+
+.btn-icon:hover::before {
+  transform: translateY(-50%) scale(1.2);
+  color: #0a0a0a;
+}

@@ -1,0 +1,38 @@
+.formulario-neon {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 300px;
+  margin: 2rem auto;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+input, button {
+  padding: 0.8rem;
+  border: 2px solid #00f0ff;
+  border-radius: 8px;
+  background-color: #0a0a0a;
+  color: #ffffff;
+  transition: all 0.3s ease;
+  outline: none;
+}
+
+/* Efecto al enfocar el input */
+input:focus {
+  border-color: #ff00cc;
+  box-shadow: 0 0 10px #ff00cc;
+}
+
+/* Efecto al pasar el mouse por el botón */
+button:hover {
+  background-color: #00f0ff;
+  color: #0a0a0a;
+  box-shadow: 0 0 12px #00f0ff;
+  cursor: pointer;
+}
+
+/* Efecto al enfocar el botón */
+button:focus {
+  border-color: #ff00cc;
+  box-shadow: 0 0 10px #ff00cc;
+}
